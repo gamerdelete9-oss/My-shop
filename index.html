@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h1>My Shop</h1>
+        <nav>
+            <a href="#">Home</a> |
+            <a href="#about">About</a> |
+            <a href="#products">Products</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Hero Section -->
+    <section>
+        <h2>Welcome to My Shop</h2>
+        <p>We provide quality products at affordable prices.</p>
+        <button>Buy Now</button>
+    </section>
+
+    <hr>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            My Shop is a small business that focuses on customer satisfaction 
+            and best quality service.
+        </p>
+    </section>
+
+    <hr>
+
+    <!-- Products Section -->
+    <section id="products">
+        <h2>Our Products</h2>
+
+        <div>
+            <h3>Product 1</h3>
+            <p>Price: ₹100</p>
+        </div>
+
+        <div>
+            <h3>Product 2</h3>
+            <p>Price: ₹200</p>
+        </div>
+
+        <div>
+            <h3>Product 3</h3>
+            <p>Price: ₹300</p>
+        </div>
+    </section>
+
+    <hr>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: myshop@email.com</p>
+        <p>Phone: 9876543210</p>
+    </section>
+
+    <hr>
+    
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 My Shop. All rights reserved.</p>
+    </footer>
+<script>
+    // Buy Now button click event
+    const button = document.querySelector("button");
+
+    button.addEventListener("click", function() {
+        alert("Thank you for your interest! We will contact you soon.");
+    });
+</script>
+</body>
+</html>
